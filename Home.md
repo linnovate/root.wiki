@@ -5,4 +5,4 @@ ICU Features (and subsystems)
 * Document management
 * Communication (whatsup/slack clone)
 * External API
-* Multilingual
+* [[Multilingual]]
