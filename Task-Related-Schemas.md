@@ -1,14 +1,50 @@
-### Tasks
-
+## User 
 ```
-tasks:{
-  author: lior,
-  type: xxx,
-  tags: [tag1, tag2, tag3],
-  duedate: 6271992761,
-  parent: ref to task
+ {
+	name: String,
+	.
+	.
+	roles: [String]
 }
 ```
-
-### Issues
-
+## Profile
+Profile
+## Project
+```
+ {
+	title: String,
+	desctiption: String,
+	administrator: uid,
+        dueDate: Date
+}
+```
+## Discussion 
+``` 
+{
+	project: pid,
+	title: String,
+	description: string,
+	dueDate: Date,
+	tags: [String/ tId],
+	status: String,
+	group: {
+		administrator: userId
+		participants: [userId]
+	}		
+}
+```
+## Task
+```
+{
+       discussion	: did,
+       responsible: uid,
+	dueDate: Date,
+	title: String,
+	description: String,
+	status: String,
+	updates: [],
+	docs: [],
+	?? subTasks: [],
+	watchers: [uid]
+}
+```
