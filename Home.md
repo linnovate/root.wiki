@@ -1,8 +1,8 @@
 ## ICU WIKI
 
 ICU Planning
-* Specification
-* Design
+* [[Specification]]
+* [[Design]]
 
 ICU Features (and subsystems)
 * [[Tasks management]]
