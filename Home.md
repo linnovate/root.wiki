@@ -10,6 +10,8 @@ ICU Technology
   * **ES6** - Feature reach abstraction and winning standard for js web development.
   * **Angular2** - The new framework from Google that is starting to be production ready 
   * **Typescript** - Angular2 uses typescript which will be a strong and supported standard ES6 precompiler now that both .
+  * **MongoDB** - For current state of icu objects and core database
+  * **ElasticSearch** - For collecting, auditing and visualising behaviours, history and actions
   
 ICU Features (and subsystems)
 * [[Tasks management]]
