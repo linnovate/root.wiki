@@ -1,10 +1,10 @@
 ## User 
 ```
- {
-	name: String,
-	.
-	.
-	roles: [String]
+{
+  name: String,
+  .
+  .
+  roles: [String]
 }
 ```
 ## Profile
