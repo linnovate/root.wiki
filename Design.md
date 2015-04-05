@@ -2,7 +2,8 @@
 
 ![task page](https://cloud.githubusercontent.com/assets/245027/6996253/ffc02e0c-db84-11e4-98e7-5fe88fdda177.jpeg)
 
-### Project page
+### Discussion page
+![](https://s3.amazonaws.com/prod.zurb/1019237/capture.jpeg?AWSAccessKeyId=AKIAIHOJ2R3C54XFOE6Q&Expires=1434966939&Signature=%2BhCDN4Wd2Z3tVVl5yFg8DxTz%2FXo%3D&response-content-disposition=attachment%3B%20filename%3Dtask-parent)
 
 ### People page
 
