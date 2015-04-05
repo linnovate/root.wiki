@@ -12,25 +12,25 @@ Profile
 ## Project
 ```
  {
-	title: String,
-	desctiption: String,
-	administrator: uid,
-        dueDate: Date
+  title: String,
+  desctiption: String,
+  administrator: uid,
+  dueDate: Date
 }
 ```
 ## Discussion 
 ``` 
 {
-	project: pid,
-	title: String,
-	description: string,
-	dueDate: Date,
-	tags: [String/ tId],
-	status: String,
-	group: {
-		administrator: userId
-		participants: [userId]
-	}		
+  project: pid,
+  title: String,
+  description: string,
+  dueDate: Date,
+  tags: [String/ tId],
+  status: String,
+  group: {
+    administrator: userId
+    participants: [userId]
+  }		
 }
 ```
 ## Task
