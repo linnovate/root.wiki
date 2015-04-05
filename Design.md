@@ -1,4 +1,4 @@
 ### Task Page
 
 
-![xx](https://www.evernote.com/shard/s4/sh/8dad58a2-ee5d-4be1-98d2-f98707361e54/e70aa0ea0b0dea5e18ce60647cc02c95/res/23b1ca2d-410a-43dc-9c52-47fee7040b85/skitch.png?resizeSmall&width=832)
+![xx](https://s3.amazonaws.com/prod.zurb/1023500/capture.jpeg?AWSAccessKeyId=AKIAIHOJ2R3C54XFOE6Q&Expires=1435732956&Signature=9EOpfxYxx2V5CLwi7Mjqetnws8w%3D&response-content-disposition=attachment%3B%20filename%3Dpeople-tasks)
