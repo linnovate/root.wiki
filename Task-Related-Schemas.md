@@ -1,4 +1,5 @@
 ## User 
+The mean.io basic user object.
 ```
 {
   name: String,
