@@ -36,15 +36,15 @@ Profile
 ## Task
 ```
 {
-       discussion	: did,
-       responsible: uid,
-	dueDate: Date,
-	title: String,
-	description: String,
-	status: String,
-	updates: [],
-	docs: [],
-	?? subTasks: [],
-	watchers: [uid]
+  discussion	: did,
+  responsible: uid,
+  dueDate: Date,
+  title: String,
+  description: String,
+  status: String,
+  updates: [],
+  docs: [],
+  refTasks [],
+  watchers: [uid]
 }
 ```
