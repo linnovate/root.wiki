@@ -1,5 +1,7 @@
 ## ICU WIKI
 
+[[Installation]]
+
 ICU Planning
 * [[Specification]]
 * [[Design]]
