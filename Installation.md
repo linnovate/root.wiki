@@ -12,8 +12,8 @@ sudo apt-get install mongodb
 sudo apt-get install git
 
 ### Install bower
-sudo mpm install -g bower
+sudo npm install -g bower
 
 ### Install gulp
-sudo mpm install -g gulp
+sudo npm install -g gulp
 
