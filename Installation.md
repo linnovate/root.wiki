@@ -22,7 +22,7 @@ sudo apt-get install git
 ```
 sudo -g npm install bower
 ```
-* ** Install gulp**
+* **Install gulp**
 ```
 sudo npm -g install gulp
 ```
