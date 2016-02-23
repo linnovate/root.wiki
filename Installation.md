@@ -12,18 +12,18 @@ sudo npm -g install npm@latest-2
 ```
 * **Install mongodb**
 ```
-sudo apt-get install mongodb
+sudo apt-get install --yes mongodb
 ```
 * **Install git**
 ```
-sudo apt-get install git
+sudo apt-get install --yes git
 ```
 * **Install bower**
 ```
-sudo -g npm install bower
+sudo npm install -g bower
 ```
 * **Install gulp**
 ```
-sudo npm -g install gulp
+sudo npm install -g gulp
 ```
 
