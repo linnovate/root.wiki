@@ -26,4 +26,8 @@ sudo npm install -g bower
 ```
 sudo npm install -g gulp
 ```
+* **mean**
+```
+touch /home/--user name--/.mean
+```
 
