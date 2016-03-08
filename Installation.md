@@ -41,4 +41,12 @@ To:
 "angular-ui-router": "latest"
 
 bower install
+
+In:
+/home/as/Desktop/icu/packages/custom/icu/server/routes/icu.js
+Mark:
+  //app.route(/^((?!\/hi\/).)*$/).all(authorization);
 ```
+
+
+
