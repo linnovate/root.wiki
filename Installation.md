@@ -46,6 +46,14 @@ In:
 /home/as/Desktop/icu/packages/custom/icu/server/routes/icu.js
 Mark:
   //app.route(/^((?!\/hi\/).)*$/).all(authorization);
+
+In:
+/home/as/Desktop/icu/packages/custom/general/server/routes/users.js
+Change From:
+//apiUri = config.api.uri
+To:
+apiUri = "http://localhost:3000"
+
 ```
 
 
