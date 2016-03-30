@@ -60,5 +60,5 @@ db.discussions.insert({ "_id" : ObjectId("56bb64ec1f1ee3eccc4aa8a3"), "title" : 
 * **Install elasticsearch**
 ```
 wget https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.1.1/elasticsearch-2.1.1.deb
-dpkg install elasticsearch-2.1.1.deb
+dpkg --install elasticsearch-2.1.1.deb
 ```
