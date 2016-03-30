@@ -34,12 +34,6 @@ touch /home/--user name--/.mean
 ```
 git clone --branch 0.3 https://github.com/linnovate/icu.git Desktop/icu
 
-Change in bower.json :
-From:
-"angular-ui-router": "#master"
-To:
-"angular-ui-router": "latest"
-
 bower install
 
 In:
