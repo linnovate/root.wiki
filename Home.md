@@ -21,3 +21,6 @@ ICU Features (and subsystems)
 * Communication (whatsup/slack clone)
 * External API
 * [[Multilingual]]
+
+Circles Api
+* https://github.com/linnovate/circles
