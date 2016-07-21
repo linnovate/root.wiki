@@ -22,5 +22,5 @@ ICU Features (and subsystems)
 * External API
 * [[Multilingual]]
 
-Circles Api
-* https://github.com/linnovate/circles
+**Circles Api**
+  https://github.com/linnovate/circles
