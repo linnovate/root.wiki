@@ -63,3 +63,8 @@ sudo apt-get install openjdk-7-jre
 wget https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.1.1/elasticsearch-2.1.1.deb
 sudo dpkg --install elasticsearch-2.1.1.deb
 ```
+### Troubleshooting
+To fix gyp and kerberos errors during mongoose installation:
+```
+sudo apt-get install libkrb5-dev
+```
