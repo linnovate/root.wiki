@@ -63,6 +63,12 @@ sudo apt-get install openjdk-7-jre
 wget https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.1.1/elasticsearch-2.1.1.deb
 sudo dpkg --install elasticsearch-2.1.1.deb
 ```
+### Docker Deployment
+1. Install [docker compose](https://docs.docker.com/compose/install/)
+2. Clone [root](https://github.com/linnovate/root) repository: `git clone git@github.com:linnovate/root.git`
+3. Go to project folder: `cd root`
+4. Run `sudo docker-compose up`. It will build image and start container. By default application exposed on port `3100`
+
 ### Troubleshooting
 To fix gyp and kerberos errors during mongoose installation:
 ```
