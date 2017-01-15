@@ -7,3 +7,4 @@ npm install
 node tools/scripts/postinstall.js (??)
 bower install
 gulp sass
+```
