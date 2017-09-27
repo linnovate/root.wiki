@@ -1,7 +1,9 @@
 ## ROOT WIKI
 
 [[Installation]]  
-[[Application]]
+
+Structure
+* [[Application]]
 
 ICU Planning
 * [[Specification]]
