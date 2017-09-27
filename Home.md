@@ -1,7 +1,7 @@
-## ICU WIKI
+## ROOT WIKI
 
-[[Installation]]
-[[Subsystems]]
+[[Installation]]  
+[[Application]]
 
 ICU Planning
 * [[Specification]]
