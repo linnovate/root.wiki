@@ -1,4 +1,4 @@
 - [[Structure]]
 - [[Server]]  
 - [[Client]]  
-- [[ Notifications ]]
+- [[ Notifications ]] (HI Integration)
