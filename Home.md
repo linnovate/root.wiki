@@ -1,6 +1,7 @@
 ## ICU WIKI
 
 [[Installation]]
+[[Subsystems]]
 
 ICU Planning
 * [[Specification]]
