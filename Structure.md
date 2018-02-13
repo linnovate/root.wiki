@@ -8,3 +8,8 @@ A URL is built by the following structure
 
 For instance If we want to navigate to a **discussion** which is filtered **by-project** and to see it's associated **tasks** the URL would be...  
 ```http://root.hrm.demo.linnovate.net/discussions/by-project/59c7b9454cb60b1200eac7be/tasks```
+
+#### Search
+
+search/keyword  
+search/_/&deleted=yes&daterange=8237479832023=  
